@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "release": "20261230.10",
+  "release": "20261230.9",
   "baseUrl": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/",
   "files": [
     {
@@ -146,16 +146,6 @@
         "baseSize": 323655680,
         "format": "nv-peds-append-v1"
       }
-    },
-    {
-      "path": "vorbisFile.dll",
-      "size": 1282152,
-      "sha256": "41d0d9deaff0bf86ca3dd8aadb936dd3a93ddd54a19920285907e1f25c2b36d7",
-      "fromSha256": [
-        "24af1d13aae354c8e7806a20104339de98978d1ef1f5a36e66cb83da61e681d6",
-        "45e098c8a1358c630a07eb2931a621ca318f790d7f5db1b709e0cd9008f467fb"
-      ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.10/vorbisFile.dll"
     }
   ]
 }
