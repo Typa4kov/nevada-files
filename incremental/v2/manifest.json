@@ -1,14 +1,15 @@
 {
   "schema": 2,
-  "release": "20261230.8",
+  "release": "20261230.9",
   "baseUrl": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/",
   "files": [
     {
       "path": "frontend.zip",
-      "size": 12729641,
-      "sha256": "3609fe287b46e706736e398186d83560f5f395bb6d5f9a1c97e192cc118ef687",
+      "size": 12108007,
+      "sha256": "9e774e2821b419716e89682b96ba960014f416a7add6a90fe3d3ded5492860c7",
       "fromSha256": [
         "2ad7b548a1d1408c74e98c7d760b26d19fa7fe798151d8b363a36bf640ac82ad",
+        "3609fe287b46e706736e398186d83560f5f395bb6d5f9a1c97e192cc118ef687",
         "3bfa8646148e06a8892c3e4d1dd0edc5c903ae195bf0b7aa3de64aa90da036a1",
         "9241471f6a7ac06916d826815fe392acece2bbd5c238ffa4b1d4735715f1877b",
         "c1e6a265a678f76ea897b6fd63b69591136ceac7c83c8cc995ef696e84a991c8",
@@ -18,7 +19,7 @@
         "ed5e8ca537746dac006c743b85f4ddb738fb15fd67e33fe18e5322401d1d68a8",
         "fe892e2f512da47d911ff89b15d9d84406395daa56158ca275b38a53e6d8db7d"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/frontend.zip"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend.zip"
     },
     {
       "path": "SAMP/custom.img",
@@ -29,7 +30,7 @@
         "9eba27bac94380279068f6a533f05c9fa5589057d0af25b6e23199cc9df3e5ef",
         "bf6db5cb7902fe925825eba62190d13def7c91d3e271c197d43bd8fd1640b1ec"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/SAMP/custom.img"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/SAMP/custom.img"
     },
     {
       "path": "SAMP/SAMP.ide",
@@ -40,7 +41,7 @@
         "3ca6319c2b5cad9ceb0df2364fc56ba4eb489624cbfef9d73f0f19c81ea1951d",
         "a4b6154312d25499b9b4efa8ca2b343a8ac3fdfe03a1dcd951850506b2542709"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/SAMP/SAMP.ide"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/SAMP/SAMP.ide"
     },
     {
       "path": "frontend/svelte_js/index.html",
@@ -49,7 +50,7 @@
       "fromSha256": [
         "251240b9a164353abb1acc5bd5c78e47fc01db0c324852c494d254b7936fb206"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/frontend/svelte_js/index.html"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend/svelte_js/index.html"
     },
     {
       "path": "frontend/svelte_js/index_new.html",
@@ -58,64 +59,67 @@
       "fromSha256": [
         "c46c7b5c0e77cc9381962e46bb073f13f28a3536cfb2782cef07084e6969d8dc"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/frontend/svelte_js/index_new.html"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend/svelte_js/index_new.html"
     },
     {
       "path": "frontend/svelte_js/sparks/hud.js",
-      "size": 689006,
-      "sha256": "cc5bc6d57ce0a3f89237a5152c4be0426739cd9f8c959b08d440e4c2a14e38c2",
+      "size": 65017,
+      "sha256": "f03c4e4b83e926cbd7a8a3db9909a9fe0d0332fa12ffa0c47eaa19d137cb1699",
       "fromSha256": [
         "17cb7ddc67f4b1d6470b803a2aacaa0c5bcf7aa670c5973bb5fe1a162923d0ea",
         "2e1a07c67daf32ff1c319aa82d230e1e27ec5736cfe8ee1575ea5a96d030e920",
         "974c2073a8ece1d197240fd47d9610a99f0003535793a5f55ea3bed6b8c2c044",
         "ac9bb8174544133ff2a01fcc9b63ce0cf8dbc01fc4c80571f7fbda52fa8e105f",
         "bab608aa9f63479f36ccee98d2ce8b115a08f0adb2ac8d8d2a7b784d809eee69",
+        "cc5bc6d57ce0a3f89237a5152c4be0426739cd9f8c959b08d440e4c2a14e38c2",
         "f2c71e617d6dbfbbd24e8985a8786c3fdb13fb88bcf3b1ce4a22a94873043add"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/frontend/svelte_js/sparks/hud.js"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend/svelte_js/sparks/hud.js"
     },
     {
       "path": "frontend/svelte_js/sparks/fammenu.js",
-      "size": 261087,
-      "sha256": "a3a287172e5c545d8b046537623938012928216d85caaae0e4a3c52d9a9ce52b",
+      "size": 263343,
+      "sha256": "fecd5b8031ab91bf1928029faac4fb36f6fca1159f0d6fd3c5805a1fdc317acb",
       "fromSha256": [
         "1a97182c75dc2b653f753d67cf6af520dc01ef71ed045f3090bdb87bd5aa556b",
         "2262c7f7b0f909e3bfbb7edb8108590bb420412d8753a2a655e6736213cb0316",
         "23605bd2b917c56cbd80ccec6ce9f9909ca4ca3299db4969138e910f341edd7a",
         "47fb9fc54b8e06be53628ad82c560523d48b04a577b4a1a3878585efd1ccfa07",
         "6eff5523ce40efaabf3f056a3da23e2137d988ced0142ab11a8dbc0a4993adac",
-        "7f03653194f49a419df213db7cec0495d5c9cf72065b86d5529500b2cf517283"
+        "7f03653194f49a419df213db7cec0495d5c9cf72065b86d5529500b2cf517283",
+        "a3a287172e5c545d8b046537623938012928216d85caaae0e4a3c52d9a9ce52b"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/frontend/svelte_js/sparks/fammenu.js"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend/svelte_js/sparks/fammenu.js"
     },
     {
       "path": "frontend/svelte_js/sparks/donate.js",
-      "size": 3336502,
-      "sha256": "911d1653077ebb250e7018f8198e38c8fb3634bc9b1905de9be183e3ce522128",
+      "size": 3341744,
+      "sha256": "f055515b24c78b1c477757ad57bf836877f0c440eba0f5f9dd3e53c6a549a7d8",
       "fromSha256": [
         "3516f35f190159ed0f8068556844e1dcde14f498ee42c1d0d7af67439460a6e5",
         "4a0341b934a50c9cc8885407811d134863a5a4c4d89ded499211ddb42204c898",
         "5e36ce6d701fedfe3a20e8b79857240765c2e4fd248439ec0aa9c21b907e8efa",
+        "911d1653077ebb250e7018f8198e38c8fb3634bc9b1905de9be183e3ce522128",
         "978e2aa864084e5f6d5431cdd0734b513a889722be08c8fb2b3cbab09a92bc25",
         "bdbe6f71b7130e597d8cff1450a0e90a33d68b37db80c8bf60d517f76c7e5f1c",
         "c4c0a5f9e02a157ef7e96ae04765650724ab7ae956cc3ff6c1337c3e42ee924b",
         "e4ec42e653478138cfe4210c20104cc09b687a6e5ac30071338b0e5b00fa0e65"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/frontend/svelte_js/sparks/donate.js"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend/svelte_js/sparks/donate.js"
     },
     {
       "path": "frontend/svelte_js/sparks/sa_map.webp",
       "size": 320102,
       "sha256": "08e5af469258bf86c0dc30ec1ac7d31dc1d128c29b49bbda05ed829c0da67061",
       "fromSha256": [],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/frontend/svelte_js/sparks/sa_map.webp"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend/svelte_js/sparks/sa_map.webp"
     },
     {
       "path": "frontend/svelte_js/sparks/lv_map.webp",
       "size": 159418,
       "sha256": "22ba3194891026631d4b0b3cd14da2e28e5da613a7dd75f2b92f273f225a9eae",
       "fromSha256": [],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/frontend/svelte_js/sparks/lv_map.webp"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend/svelte_js/sparks/lv_map.webp"
     },
     {
       "path": "fastman92limitAdjuster_GTASA.ini",
@@ -125,7 +129,7 @@
         "df2868e8c793a22c6a04bf3ce12f21bbcbc1070311ffa3eeb3bb413b9ab0941b",
         "f264f7969c49208501f200282167ecd419133731bcfa2535b191bb182c1400db"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/fastman92limitAdjuster_GTASA.ini"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/fastman92limitAdjuster_GTASA.ini"
     },
     {
       "path": "models/peds.img",
@@ -136,7 +140,7 @@
       ],
       "delta": {
         "path": "models/peds.img.nvdelta",
-        "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.8/models/peds.img.nvdelta",
+        "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/models/peds.img.nvdelta",
         "size": 1413284,
         "sha256": "30635159f4146dedb85d5d8c9f118ac336829122c6baac464314f06c93b10dcf",
         "baseSize": 323655680,
