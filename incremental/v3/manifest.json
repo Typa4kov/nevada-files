@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "release": "20270101.5",
+  "release": "20270101.6",
   "baseUrl": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v3/",
   "files": [
     {
@@ -23,25 +23,27 @@
     },
     {
       "path": "SAMP/custom.img",
-      "size": 1314816,
-      "sha256": "412871a5a6b68215bcb481df9f3bbf57bc4dd2cb70ef3d972bdeafac10433393",
+      "size": 2410496,
+      "sha256": "08203ea17233a114bb52fa2b9fe9001fd9a8435ccf32b8a4ff71ea468ecb62d8",
       "fromSha256": [
         "20de16a9abe3b2bf6f9fa415d855230a9c5487433b3c77037c2ee84d5f35df38",
+        "412871a5a6b68215bcb481df9f3bbf57bc4dd2cb70ef3d972bdeafac10433393",
         "9eba27bac94380279068f6a533f05c9fa5589057d0af25b6e23199cc9df3e5ef",
         "bf6db5cb7902fe925825eba62190d13def7c91d3e271c197d43bd8fd1640b1ec"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/SAMP/custom.img"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20270101.6/SAMP/custom.img"
     },
     {
       "path": "SAMP/SAMP.ide",
-      "size": 147549,
-      "sha256": "8524e1e1bffbeadef9c32b952ed0ddbb7a49fab8f19817dfbf86c076b133cdb2",
+      "size": 147813,
+      "sha256": "b3abfac3520a4be51096afdce690db05304a961cec6cbef880977fdfd42c0f17",
       "fromSha256": [
         "2b90ddb67e69cb88ebebc8f01755730e2bdaf4d13f94f0456fd0315fbb2801dd",
         "3ca6319c2b5cad9ceb0df2364fc56ba4eb489624cbfef9d73f0f19c81ea1951d",
+        "8524e1e1bffbeadef9c32b952ed0ddbb7a49fab8f19817dfbf86c076b133cdb2",
         "a4b6154312d25499b9b4efa8ca2b343a8ac3fdfe03a1dcd951850506b2542709"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/SAMP/SAMP.ide"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20270101.6/SAMP/SAMP.ide"
     },
     {
       "path": "frontend/svelte_js/index.html",
