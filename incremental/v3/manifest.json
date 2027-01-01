@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "release": "20270101.3",
+  "release": "20270101.4",
   "baseUrl": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v3/",
   "files": [
     {
@@ -97,8 +97,8 @@
     },
     {
       "path": "frontend/svelte_js/sparks/donate.js",
-      "size": 3341744,
-      "sha256": "f055515b24c78b1c477757ad57bf836877f0c440eba0f5f9dd3e53c6a549a7d8",
+      "size": 3341885,
+      "sha256": "719d86f642cb9def2c478bc92fa293998a4aee325c30a04b21bc6c7b3ff3178e",
       "fromSha256": [
         "3516f35f190159ed0f8068556844e1dcde14f498ee42c1d0d7af67439460a6e5",
         "4a0341b934a50c9cc8885407811d134863a5a4c4d89ded499211ddb42204c898",
@@ -107,9 +107,10 @@
         "978e2aa864084e5f6d5431cdd0734b513a889722be08c8fb2b3cbab09a92bc25",
         "bdbe6f71b7130e597d8cff1450a0e90a33d68b37db80c8bf60d517f76c7e5f1c",
         "c4c0a5f9e02a157ef7e96ae04765650724ab7ae956cc3ff6c1337c3e42ee924b",
-        "e4ec42e653478138cfe4210c20104cc09b687a6e5ac30071338b0e5b00fa0e65"
+        "e4ec42e653478138cfe4210c20104cc09b687a6e5ac30071338b0e5b00fa0e65",
+        "f055515b24c78b1c477757ad57bf836877f0c440eba0f5f9dd3e53c6a549a7d8"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend/svelte_js/sparks/donate.js"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20270101.4/frontend/svelte_js/sparks/donate.js"
     },
     {
       "path": "frontend/svelte_js/sparks/sa_map.webp",
