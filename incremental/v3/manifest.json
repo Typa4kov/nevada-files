@@ -1,6 +1,6 @@
 {
   "schema": 3,
-  "release": "20270101.1",
+  "release": "20270101.2",
   "baseUrl": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v3/",
   "files": [
     {
@@ -63,8 +63,8 @@
     },
     {
       "path": "frontend/svelte_js/sparks/hud.js",
-      "size": 65017,
-      "sha256": "f03c4e4b83e926cbd7a8a3db9909a9fe0d0332fa12ffa0c47eaa19d137cb1699",
+      "size": 67692,
+      "sha256": "e2b99dd606cf814e6d479e2cadc3f0438aedb7435884d55edcbbbc2e45915f66",
       "fromSha256": [
         "17cb7ddc67f4b1d6470b803a2aacaa0c5bcf7aa670c5973bb5fe1a162923d0ea",
         "2e1a07c67daf32ff1c319aa82d230e1e27ec5736cfe8ee1575ea5a96d030e920",
@@ -72,14 +72,15 @@
         "ac9bb8174544133ff2a01fcc9b63ce0cf8dbc01fc4c80571f7fbda52fa8e105f",
         "bab608aa9f63479f36ccee98d2ce8b115a08f0adb2ac8d8d2a7b784d809eee69",
         "cc5bc6d57ce0a3f89237a5152c4be0426739cd9f8c959b08d440e4c2a14e38c2",
-        "f2c71e617d6dbfbbd24e8985a8786c3fdb13fb88bcf3b1ce4a22a94873043add"
+        "f2c71e617d6dbfbbd24e8985a8786c3fdb13fb88bcf3b1ce4a22a94873043add",
+        "f03c4e4b83e926cbd7a8a3db9909a9fe0d0332fa12ffa0c47eaa19d137cb1699"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20261230.9/frontend/svelte_js/sparks/hud.js"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20270101.2/frontend/svelte_js/sparks/hud.js"
     },
     {
       "path": "frontend/svelte_js/sparks/fammenu.js",
-      "size": 253066,
-      "sha256": "8bf72816d8beb59425866c5ffb3f3d52129a262ab5e4acc4103251d65efc3b85",
+      "size": 253464,
+      "sha256": "057a5f6530c0640eee835b8322120c08fe847443c7578b62c8d5b2643d995bb2",
       "fromSha256": [
         "1a97182c75dc2b653f753d67cf6af520dc01ef71ed045f3090bdb87bd5aa556b",
         "2262c7f7b0f909e3bfbb7edb8108590bb420412d8753a2a655e6736213cb0316",
@@ -91,7 +92,7 @@
         "fecd5b8031ab91bf1928029faac4fb36f6fca1159f0d6fd3c5805a1fdc317acb",
         "8bf72816d8beb59425866c5ffb3f3d52129a262ab5e4acc4103251d65efc3b85"
       ],
-      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20270101.1/frontend/svelte_js/sparks/fammenu.js"
+      "url": "https://raw.githubusercontent.com/Typa4kov/nevada-files/main/incremental/v2/versions/20270101.2/frontend/svelte_js/sparks/fammenu.js"
     },
     {
       "path": "frontend/svelte_js/sparks/donate.js",
